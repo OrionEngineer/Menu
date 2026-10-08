@@ -1,7 +1,7 @@
 // 雷氏风味斋电子菜单 Service Worker
 // 提供离线缓存能力
 
-const CACHE_NAME = 'menu-cache-v1';
+const CACHE_NAME = 'menu-cache-v2';
 const CACHE_URLS = [
   './',
   './index.html',
